@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Data Montir/Mekanik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Kelola Montir/Mekanik</h2>
+        <form>
+            <label for="nama">Nama Mekanik</label>
+            <input type="text" id="nama" name="nama">
+
+            <label for="kategori">Kategori</label>
+            <select id="kategori" name="kategori">
+                <option value="junior">Junior Mekanik</option>
+                <option value="senior" selected>Senior Mekanik</option>
+                <option value="kepala">Kepala Mekanik</option>
+            </select>
+
+            <label for="deskripsi">Deskripsi Skill</label>
+            <textarea id="deskripsi" name="deskripsi" rows="3"></textarea>
+
+            <label>Kemampuan</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="kemampuan" value="service_ringan"> Service Ringan</label>
+                <label><input type="checkbox" name="kemampuan" value="service_besar"> Service Besar</label>
+                <label><input type="checkbox" name="kemampuan" value="body_repair"> Body Repair</label>
+            </div>
+
+            <div class="row">
+                <div class="col">
+                    <label for="ttl">Tempat Lahir, Tanggal Lahir</label>
+                    <input type="text" id="tempat" name="tempat" placeholder="Tempat">
+                    <input type="date" id="tanggal" name="tanggal">
+                </div>
+                <div class="foto">
+                    <div class="foto-box">😊</div>
+                    <a href="#" class="upload-link">Upload Foto</a>
+                </div>
+            </div>
+
+            <label for="telp">Telepon</label>
+            <input type="text" id="telp" name="telp">
+
+            <div class="button-group">
+                <button type="submit">Simpan</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
